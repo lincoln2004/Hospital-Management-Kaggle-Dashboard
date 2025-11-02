@@ -1,0 +1,53 @@
+week,staff_name,service,present,year
+1,Davi Lucca Dias Jesus,emergency,0,2025
+2,Yago Lima da Conceição,emergency,1,2025
+3,Liz Peixoto Gonçalves,ICU,0,2025
+4,Giovanna Freitas Siqueira,ICU,0,2025
+5,Gabriel Lopes Novaes,general_medicine,0,2025
+6,Vitor Hugo da Rocha Moura,ICU,0,2025
+7,Ryan Ribeiro Monteiro,emergency,1,2025
+8,João Pedro Dias Cavalcante,emergency,1,2025
+9,Francisco Sousa Gonçalves,general_medicine,0,2025
+10,Antonella Melo Leão,emergency,0,2025
+11,Pedro Rezende da Rocha,general_medicine,1,2025
+12,Davi Lucca Dias Jesus,emergency,0,2025
+13,Isabela da Cruz Vasconcelos,emergency,0,2025
+14,Alana Andrade Câmara,general_medicine,0,2025
+15,Sophie Melo Farias,general_medicine,0,2025
+16,Maria Liz Vieira Farias,general_medicine,0,2025
+17,Yuri da Paz Sá,ICU,1,2025
+18,Natália Ribeiro Machado,emergency,0,2025
+19,Eduardo Peixoto Cirino,general_medicine,0,2025
+20,Clara Almeida Barros,general_medicine,1,2025
+21,Ryan Ribeiro Monteiro,emergency,1,2025
+22,Ryan Ribeiro Monteiro,emergency,0,2025
+23,Liz Peixoto Gonçalves,ICU,0,2025
+24,Sophie Melo Farias,general_medicine,0,2025
+25,Pedro Rezende da Rocha,general_medicine,0,2025
+26,Kevin Santos Lopes,general_medicine,1,2025
+27,Olívia da Costa Nunes,emergency,0,2025
+28,Liam Carvalho Gonçalves,general_medicine,0,2025
+29,Ryan Ribeiro Monteiro,emergency,0,2025
+30,Sophie Melo Farias,general_medicine,0,2025
+31,Clara Almeida Barros,general_medicine,1,2025
+32,Pedro Rezende da Rocha,general_medicine,1,2025
+33,Luiz Otávio Cardoso Cavalcante,general_medicine,0,2025
+34,Antonella Melo Leão,emergency,0,2025
+35,Yago Monteiro Jesus,emergency,1,2025
+36,Sophie Melo Farias,general_medicine,0,2025
+37,Leandro Sales Monteiro,general_medicine,0,2025
+38,Rafael Almeida Oliveira,general_medicine,0,2025
+39,Augusto Lopes Rezende,emergency,0,2025
+40,Brenda Monteiro Cavalcante,general_medicine,1,2025
+41,Rafael Almeida Oliveira,general_medicine,1,2025
+42,Yago Lima da Conceição,emergency,1,2025
+43,Enzo Gabriel Pinto Nascimento,emergency,1,2025
+44,Oliver Viana da Paz,ICU,0,2025
+45,Francisco Aragão Cavalcante,ICU,0,2025
+46,Liz Peixoto Gonçalves,ICU,0,2025
+47,Nicolas Sales Garcia,emergency,1,2025
+48,Isabela da Cruz Vasconcelos,emergency,0,2025
+49,Maria Júlia Ramos Caldeira,general_medicine,0,2025
+50,Francisco Sousa Gonçalves,general_medicine,0,2025
+51,Liz Peixoto Gonçalves,ICU,0,2025
+52,Liam Carvalho Gonçalves,general_medicine,1,2025
